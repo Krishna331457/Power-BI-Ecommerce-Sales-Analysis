@@ -26,7 +26,5 @@ The dashboard provides insights into sales performance, profit, customer behavio
 - Project Report (PDF)
 - Dataset (Excel/CSV)
 
-## 👨‍💻 Author
-Krishna Kumar Dubey  
-B.Tech Student  
-Jagannath University Jaipur
+## 👨‍💻 Created by
+Krishna Kumar Dubey 
